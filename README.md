@@ -14,7 +14,7 @@ EXTC Engineering student at FCRIT, building at the intersection of **embedded sy
 - **LoRa Multi-Patient Monitor**: Spark-a-thon 2026 Runner-up
 - **IR Beam-Break Intruder Alarm**: breadboard to custom PCB
 - **[Expense Splitter](https://github.com/rushikesh19052007/expense-splitter)**: Python/Tkinter with settlement optimization
-- - **[Food Ordering System](https://github.com/rushikesh19052007/food-ordering-system)**: Java Swing app with GST billing
+- **[Food Ordering System](https://github.com/rushikesh19052007/food-ordering-system)**: Java Swing app with GST billing
 - **[Dino Run](https://github.com/rushikesh19052007/dino-run-game)**: Java Swing endless-runner game
 
 ## 🏆 Highlights
