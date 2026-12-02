@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Rushikesh 👋
 
-<!--
-**rushikesh19052007/rushikesh19052007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+EXTC Engineering student at FCRIT, building at the intersection of **embedded systems, IoT, and electronics**.
 
-Here are some ideas to get you started:
+## 🔧 What I work with
+- **Embedded:** C/C++ on Arduino, sensor interfacing, timing-based measurement
+- **Electronics:** Circuit design, breadboard prototyping, PCB soldering
+- **HDL:** Verilog (VLSI SoC design, Maven Silicon virtual internship)
+- **IoT:** LoRa-based communication and multi-node monitoring
+- **Software:** Python, Java, Git, Firebase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured projects
+- **Smart Health & Safety Wheelchair** (Mini Project 1A)
+- **LoRa Multi-Patient Monitor**: Spark-a-thon 2026 Runner-up
+- **IR Beam-Break Intruder Alarm**: breadboard to custom PCB
+- **Expense Splitter**: Python/Tkinter with settlement optimization
+- **Food Ordering System & Dino Run**: Java Swing applications
+
+## 🏆 Highlights
+- Spark-a-thon 2026 Runner-up
+- Smart India Hackathon 2026, internal round cleared (Team Ashvattha)
+- General Secretary cum Treasurer, EXTC Hackathon Association
+
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/rushikesh-dudhavadkar-2aa64a387) · rushikeshdudhavadkar@gmail.com
