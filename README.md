@@ -13,7 +13,7 @@ EXTC Engineering student at FCRIT, building at the intersection of **embedded sy
 - **Smart Health & Safety Wheelchair** (Mini Project 1A)
 - **LoRa Multi-Patient Monitor**: Spark-a-thon 2026 Runner-up
 - **IR Beam-Break Intruder Alarm**: breadboard to custom PCB
-- **Expense Splitter**: Python/Tkinter with settlement optimization
+- **[Expense Splitter](https://github.com/rushikesh19052007/expense-splitter)**: Python/Tkinter with settlement optimization
 - **Food Ordering System & Dino Run**: Java Swing applications
 
 ## 🏆 Highlights
